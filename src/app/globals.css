@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 98%;
+    --foreground: 24 15% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 15% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 15% 10%;
+
+    --primary: 39 49% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 36 28% 94%;
+    --secondary-foreground: 24 15% 15%;
+
+    --muted: 36 20% 93%;
+    --muted-foreground: 30 8% 46%;
+
+    --accent: 39 45% 94%;
+    --accent-foreground: 39 49% 32%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 36 18% 89%;
+    --input: 36 18% 86%;
+    --ring: 39 49% 56%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-gold-200 selection:text-onyx;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight text-onyx;
+  }
+}
+
+/* Custom luxury gradients and utilities */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #DFCA9E 0%, #C5A059 50%, #9B7B3B 100%);
+}
+
+.bg-champagne-gradient {
+  background: linear-gradient(180deg, #FAF8F5 0%, #F5EFEB 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #B38F46 0%, #C5A059 50%, #8C6A2A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(197, 160, 89, 0.22);
+}
+
+.gold-border-glow {
+  border-color: #DBC18C;
+  box-shadow: 0 0 15px rgba(197, 160, 89, 0.15);
+}
+
+/* Subtle luxury scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFD5C6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C5A059;
+}
